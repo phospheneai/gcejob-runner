@@ -1,4 +1,4 @@
-# gcejob
+# gcejob <img align="right" src="https://raw.githubusercontent.com/phospheneai/gcejob-runner/main/docs/assets/made-at-authenta.png" alt="Made at Authenta" height="36">
 
 [![PyPI](https://img.shields.io/pypi/v/gcejob)](https://pypi.org/project/gcejob/)
 [![License](https://img.shields.io/pypi/l/gcejob)](https://github.com/phospheneai/gcejob-runner/blob/main/LICENSE)
